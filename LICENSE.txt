@@ -1,0 +1,5 @@
+Copyright (c) 2026 The Useful Myth Bureau. All rights reserved.
+
+Visitors may download, print, and share their own generated case files for personal or non-commercial use with the Bureau credit retained. The source code, visual design, and authored case text are reserved; this archive does not grant permission to resell the source, operate a competing service using these assets, or imply official endorsement.
+
+No third-party media, fonts, or software packages are bundled with this release.
